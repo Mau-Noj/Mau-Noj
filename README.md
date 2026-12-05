@@ -170,9 +170,9 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
 <br/><br/>
 
 <!-- YOUTUBE_START -->
-<a href="https://www.youtube.com/watch?v=sW7tIPUK2Tw"><img src="https://i.ytimg.com/vi/sW7tIPUK2Tw/hqdefault.jpg" width="45%" alt="Último video" /></a>
+<a href="https://www.youtube.com/watch?v=tl721zDXc0c"><img src="https://i.ytimg.com/vi/tl721zDXc0c/hqdefault.jpg" width="45%" alt="Último video" /></a>
 
-**🎬 Último video:** [¿Todavía llevas tu negocio en un cuaderno?](https://www.youtube.com/watch?v=sW7tIPUK2Tw)
+**🎬 Último video:** [Comprendiendo lo Casos de uso de Negocio](https://www.youtube.com/watch?v=tl721zDXc0c)
 <!-- YOUTUBE_END -->
 
 </div>
