@@ -170,9 +170,9 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
 <br/><br/>
 
 <!-- YOUTUBE_START -->
-<a href="https://www.youtube.com/watch?v=tl721zDXc0c"><img src="https://i.ytimg.com/vi/tl721zDXc0c/hqdefault.jpg" width="45%" alt="Último video" /></a>
+<a href="https://www.youtube.com/watch?v=9v0xbgtU8Q4"><img src="https://i.ytimg.com/vi/9v0xbgtU8Q4/hqdefault.jpg" width="45%" alt="Último video" /></a>
 
-**🎬 Último video:** [Comprendiendo lo Casos de uso de Negocio](https://www.youtube.com/watch?v=tl721zDXc0c)
+**🎬 Último video:** [¿Cómo logró SEGA este 3D con solo 64 KB de RAM? | Contra: Hard Corps](https://www.youtube.com/watch?v=9v0xbgtU8Q4)
 <!-- YOUTUBE_END -->
 
 </div>
