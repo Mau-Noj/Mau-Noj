@@ -25,7 +25,7 @@
 
 ---
 
-<img align="right" width="38%" src="https://github-readme-stats-opal-beta-24.vercel.app/api?username=Mau-Noj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=CDD9E5" />
+<img align="right" width="38%" src="https://raw.githubusercontent.com/Mau-Noj/Mau-Noj/output/stats.svg" alt="Actividad en GitHub de Mau-Noj" />
 
 ### `> whoami`
 
@@ -54,6 +54,29 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🍽️ Zennin Bistro</h3>
+      <p>Sistema de gestión de restaurante: pedidos, mesas, inventario, pagos y pantalla de cocina en tiempo real por WebSockets. Infraestructura en AWS definida como código.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+      </p>
+      <a href="https://github.com/Mau-Noj/Proyecto_Restaurante">💻 Ver código</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📐 Lab Cuantitativo API</h3>
+      <p>API REST de métodos cuantitativos: simplex, Newton, integración numérica, estadística, anualidades y VPN/TIR.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white" />
+      </p>
+      <a href="https://github.com/Mau-Noj/Backend-lab-cuantitativo">💻 Ver código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🌐 Professional Portfolio</h3>
       <p>Aplicación web responsiva con pipeline de CI/CD y deployment automatizado. Diseñada para rendimiento y mantenibilidad.</p>
       <p>
@@ -64,11 +87,12 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
       <a href="https://mauricionoj.com">🔗 Ver en vivo</a> · <a href="https://github.com/Mau-Noj/portafolio">💻 Ver código</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Compiler / AST Parser</h3>
-      <p>Parser que genera Abstract Syntax Trees para gramáticas personalizadas. Análisis léxico, sintáctico y semántico completo.</p>
+      <h3>🧪 Analizador de Nomenclatura Química</h3>
+      <p>API que interpreta fórmulas químicas con una gramática propia en ANTLR4. Analiza nomenclatura, balancea ecuaciones e incluye un modo quiz.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/ANTLR-EC1C24?style=flat-square&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       </p>
       <a href="https://github.com/Mau-Noj/Analizador_nomenclatura_qu-mica_ANTLR4">💻 Ver código</a>
     </td>
@@ -90,7 +114,6 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
       </p>
-      <a href="https://github.com/Mau-Noj/flexicalc-api">💻 Ver código</a>
     </td>
   </tr>
 </table>
@@ -109,15 +132,25 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 #### 🧰 Frameworks & Plataformas
 
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+#### ☁️ Datos & DevOps
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 #### 🖥️ Entorno
 
@@ -134,12 +167,12 @@ pasión    : Open Source · Linux · Arquitectura de Sistemas
 
 <div align="center">
 
-<img height="175em" src="https://streak-stats.demolab.com/?user=Mau-Noj&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" />
-<img height="175em" src="https://github-readme-stats-opal-beta-24.vercel.app/api/top-langs/?username=Mau-Noj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
+<img height="175em" src="https://streak-stats.demolab.com/?user=Mau-Noj&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" alt="Racha de contribuciones" />
+<img height="175em" src="https://raw.githubusercontent.com/Mau-Noj/Mau-Noj/output/langs.svg" alt="Lenguajes más usados" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph-peach-seven.vercel.app/graph?username=Mau-Noj&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B6B&area=true&area_color=58A6FF" width="95%" />
+<img src="https://raw.githubusercontent.com/Mau-Noj/Mau-Noj/output/activity.svg" width="95%" alt="Contribuciones por semana durante el último año" />
 
 </div>
 
