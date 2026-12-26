@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" role="img" aria-label="Contribuciones por semana (último año)" font-family="'Segoe UI', Ubuntu, 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Contribuciones por semana (último año)</title>
+<rect x=".5" y=".5" width="899" height="225" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="36" fill="#58A6FF" font-size="17" font-weight="600">Contribuciones por semana (último año)</text>
+<text x="876" y="36" fill="#8B949E" font-size="13" text-anchor="end">Mejor semana: 78 contribuciones</text>
+<rect x="24.0" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="40.1" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="56.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="56.2" y="210" fill="#8B949E" font-size="12">ene</text>
+<rect x="72.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="88.3" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="104.4" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="120.5" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="120.5" y="210" fill="#8B949E" font-size="12">feb</text>
+<rect x="136.5" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="152.6" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="168.7" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="184.8" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="184.8" y="210" fill="#8B949E" font-size="12">mar</text>
+<rect x="200.8" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="216.9" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="233.0" y="135.9" width="12.1" height="52.1" rx="2" fill="#58A6FF"/>
+<rect x="249.1" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="265.1" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="265.1" y="210" fill="#8B949E" font-size="12">abr</text>
+<rect x="281.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="297.3" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="313.4" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="329.4" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="329.4" y="210" fill="#8B949E" font-size="12">may</text>
+<rect x="345.5" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="361.6" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="377.7" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="393.7" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="409.8" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="409.8" y="210" fill="#8B949E" font-size="12">jun</text>
+<rect x="425.9" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="442.0" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="458.0" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="474.1" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="474.1" y="210" fill="#8B949E" font-size="12">jul</text>
+<rect x="490.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="506.3" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="522.3" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="538.4" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="538.4" y="210" fill="#8B949E" font-size="12">ago</text>
+<rect x="554.5" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="570.6" y="72.0" width="12.1" height="116.0" rx="2" fill="#58A6FF"/>
+<rect x="586.6" y="125.5" width="12.1" height="62.5" rx="2" fill="#58A6FF"/>
+<rect x="602.7" y="173.1" width="12.1" height="14.9" rx="2" fill="#58A6FF"/>
+<rect x="618.8" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<text x="618.8" y="210" fill="#8B949E" font-size="12">sep</text>
+<rect x="634.9" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="650.9" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="667.0" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="683.1" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="683.1" y="210" fill="#8B949E" font-size="12">oct</text>
+<rect x="699.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="715.2" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="731.3" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="747.4" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<text x="747.4" y="210" fill="#8B949E" font-size="12">nov</text>
+<rect x="763.5" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="779.5" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="795.6" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="811.7" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<rect x="827.8" y="185.0" width="12.1" height="3.0" rx="2" fill="#21262D"/>
+<text x="827.8" y="210" fill="#8B949E" font-size="12">dic</text>
+<rect x="843.8" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+<rect x="859.9" y="182.0" width="12.1" height="6.0" rx="2" fill="#58A6FF"/>
+</svg>

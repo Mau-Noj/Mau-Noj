@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="206" viewBox="0 0 360 206" role="img" aria-label="Actividad en GitHub" font-family="'Segoe UI', Ubuntu, 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Actividad en GitHub</title>
+<rect x=".5" y=".5" width="359" height="205" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="36" fill="#58A6FF" font-size="17" font-weight="600">Actividad en GitHub</text>
+<text x="24" y="70" fill="#8B949E" font-size="14">Contribuciones totales</text><text x="336" y="70" fill="#E6EDF3" font-size="15" font-weight="700" text-anchor="end">205</text>
+<text x="24" y="98" fill="#8B949E" font-size="14">En el último año</text><text x="336" y="98" fill="#E6EDF3" font-size="15" font-weight="700" text-anchor="end">183</text>
+<text x="24" y="126" fill="#8B949E" font-size="14">Días activos</text><text x="336" y="126" fill="#E6EDF3" font-size="15" font-weight="700" text-anchor="end">34</text>
+<text x="24" y="154" fill="#8B949E" font-size="14">Racha más larga</text><text x="336" y="154" fill="#E6EDF3" font-size="15" font-weight="700" text-anchor="end">6 días</text>
+<text x="24" y="182" fill="#8B949E" font-size="14">Repositorios públicos</text><text x="336" y="182" fill="#E6EDF3" font-size="15" font-weight="700" text-anchor="end">13</text>
+</svg>
