@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="195" viewBox="0 0 420 195" role="img" aria-label="Lenguajes (promedio por repositorio)" font-family="'Segoe UI', Ubuntu, 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Lenguajes (promedio por repositorio)</title>
+<rect x=".5" y=".5" width="419" height="194" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="36" fill="#58A6FF" font-size="17" font-weight="600">Lenguajes (promedio por repositorio)</text>
+<clipPath id="bar"><rect x="24" y="54" width="372" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="24.00" y="54" width="79.47" height="10" fill="#e34c26"/><rect x="103.47" y="54" width="61.59" height="10" fill="#3572A5"/><rect x="165.06" y="54" width="58.77" height="10" fill="#f1e05a"/><rect x="223.83" y="54" width="37.69" height="10" fill="#844FBA"/><rect x="261.52" y="54" width="37.24" height="10" fill="#b07219"/><rect x="298.76" y="54" width="37.20" height="10" fill="#00ADD8"/><rect x="335.96" y="54" width="37.20" height="10" fill="#e38c00"/><rect x="373.16" y="54" width="22.84" height="10" fill="#8B949E"/></g>
+<circle cx="29" cy="88" r="5" fill="#e34c26"/><text x="42" y="92" fill="#E6EDF3" font-size="13">HTML<tspan fill="#8B949E" dx="6">21.4%</tspan></text>
+<circle cx="225" cy="88" r="5" fill="#3572A5"/><text x="238" y="92" fill="#E6EDF3" font-size="13">Python<tspan fill="#8B949E" dx="6">16.6%</tspan></text>
+<circle cx="29" cy="113" r="5" fill="#f1e05a"/><text x="42" y="117" fill="#E6EDF3" font-size="13">JavaScript<tspan fill="#8B949E" dx="6">15.8%</tspan></text>
+<circle cx="225" cy="113" r="5" fill="#844FBA"/><text x="238" y="117" fill="#E6EDF3" font-size="13">HCL<tspan fill="#8B949E" dx="6">10.1%</tspan></text>
+<circle cx="29" cy="138" r="5" fill="#b07219"/><text x="42" y="142" fill="#E6EDF3" font-size="13">Java<tspan fill="#8B949E" dx="6">10.0%</tspan></text>
+<circle cx="225" cy="138" r="5" fill="#00ADD8"/><text x="238" y="142" fill="#E6EDF3" font-size="13">Go<tspan fill="#8B949E" dx="6">10.0%</tspan></text>
+<circle cx="29" cy="163" r="5" fill="#e38c00"/><text x="42" y="167" fill="#E6EDF3" font-size="13">TSQL<tspan fill="#8B949E" dx="6">10.0%</tspan></text>
+<circle cx="225" cy="163" r="5" fill="#8B949E"/><text x="238" y="167" fill="#E6EDF3" font-size="13">Otros<tspan fill="#8B949E" dx="6">6.1%</tspan></text>
+</svg>
